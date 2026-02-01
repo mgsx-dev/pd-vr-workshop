@@ -38,6 +38,7 @@ Some [MGSX](http://www.mgsx.net/) applications based on PD :
 
 ## PD help
 
+* A currated list of PD objects and provided objects useful for the current workshop in **pd/help.pd**
 * Get the list of PD objects : **Help/List of objects...**
 * right click on a pd object to get help (you can write your own help file by creating a patch with the same name suffixed by **-help.pd**)
 * find an object by its name : menu **Find/Find...**
@@ -53,6 +54,8 @@ Some [MGSX](http://www.mgsx.net/) applications based on PD :
 * [CTRL+Click Left] : contextual play mode (useful to change control in edit mode)
 * [Click left] (in play mode) : act on controller or send message
 * [Shift + Click left] (in play mode) : fine grain control
+* [CTRL+T] : insert an object into a connection.
+* [CTRL+R] : show PD main window
 
 ## PD Resources
 
